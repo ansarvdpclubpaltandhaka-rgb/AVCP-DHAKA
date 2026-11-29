@@ -10,90 +10,81 @@ button{width:95%;padding:12px;background:#2e7d32;color:white;border:none;border-
 .menubar{background:#1b5e20;padding:12px 5px;position:sticky;top:0;z-index:100;display:flex;justify-content:center;gap:5px;overflow-x:auto;white-space:nowrap}
 .menubar a{color:white;text-decoration:none;font-weight:bold;font-size:15px;padding:8px 14px;border-radius:20px;background:#2e7d32}
 .menubar a:hover{background:#43a047}
-
-/* ===== NEW INTRO - NO LOGO, ONLY LEKHA ===== */
 #splash{position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(#e8f5e9,#ffffff);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;box-sizing:border-box;overflow-y:auto}
 .photo-box{width:80px;height:80px;object-fit:cover;border-radius:50%;border:3px solid #2e7d32;margin:3px}
 .splash-top{font-size:19px;font-weight:bold;color:#1b5e20;line-height:1.5;border-top:3px solid #2e7d32;border-bottom:3px solid #2e7d32;padding:12px 5px}
 .splash-club{font-size:27px;font-weight:bold;color:#1b5e20;margin-top:28px;line-height:1.4}
-.splash-name{margin-top:22px}
-.splash-name b{font-size:21px;color:#111}
-.splash-name span{font-size:15px;color:#444;line-height:1.7}
+.splash-name{margin-top:22px}.splash-name b{font-size:21px;color:#111}.splash-name span{font-size:15px;color:#444;line-height:1.7}
 .splash-msg{background:white;padding:14px;border-radius:12px;max-width:360px;font-size:14px;color:#333;line-height:1.7;margin-top:25px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
 #main{display:none}
 
-/* ===== UNIQUE ADVANCE ANIMATION - ONLY ADD ===== */
-.sky-box{background:linear-gradient(#87CEEB,#e8f5e9);border-radius:15px;max-width:360px;margin:10px auto 0;overflow:hidden;position:relative;padding-top:8px}
-.sun{width:45px;height:45px;background:#FFD700;border-radius:50%;position:absolute;top:8px;right:15px;box-shadow:0 0 20px #FFD700;animation:sunGlow 1.5s infinite alternate}
-@keyframes sunGlow{from{box-shadow:0 0 10px #FFD700}to{box-shadow:0 0 30px #FF9800}}
-.cloud{position:absolute;background:white;border-radius:20px;opacity:0.9;animation:cloudMove linear infinite}
-.cloud1{width:60px;height:22px;top:12px;left:-70px;animation-duration:9s}
-.cloud2{width:45px;height:18px;top:38px;left:-50px;animation-duration:12s;animation-delay:1s}
-@keyframes cloudMove{to{left:110%}}
-.flag{position:absolute;top:5px;left:10px;font-size:28px;animation:flagWave 0.8s infinite alternate;z-index:2}
-@keyframes flagWave{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
-.road{position:relative;height:105px;margin-top:55px;border-top:3px dashed #fff;background:#555;border-bottom:5px solid #1b5e20}
-.man{font-size:62px;position:absolute;bottom:5px;left:-70px;animation:walkMan 3s ease-out forwards;z-index:3}
-.bag{font-size:30px;position:absolute;bottom:5px;left:168px;opacity:0;animation:bagDrop 0.6s 3s forwards;z-index:2}
-.salute-text{position:absolute;top:-2px;left:0;width:100%;font-size:14px;font-weight:bold;color:#1b5e20;background:#fff;padding:6px 0;border-radius:10px;opacity:0;animation:showSalute 1s 3.6s forwards;box-shadow:0 2px 8px rgba(0,0,0,0.2);z-index:4}
-@keyframes walkMan{0%{left:-70px}70%{left:150px}100%{left:145px}}
-@keyframes bagDrop{from{opacity:0;transform:translateY(-50px) rotate(-20deg)}to{opacity:1;transform:translateY(0)}}
-@keyframes showSalute{to{opacity:1}}
-.login-anim{opacity:0;transform:translateY(30px) scale(0.95);animation:showLogin 0.9s 4.2s forwards}
-@keyframes showLogin{to{opacity:1;transform:translateY(0) scale(1)}}
+/* ===== SUPER UNIQUE - PALTAN CLUB SPECIAL ===== */
+.ultra-box{background:linear-gradient(#aee2ff 0%, #e8f5e9 55%, #d7ffd9 100%);border-radius:18px;max-width:360px;margin:10px auto 0;overflow:hidden;position:relative;border:2px solid #1b5e20;box-shadow:0 5px 20px rgba(0,0,0,0.2)}
+.top-bar{background:#1b5e20;color:white;font-size:12px;font-weight:bold;padding:6px;letter-spacing:1px}
+.sun2{width:42px;height:42px;background:#FFD700;border-radius:50%;position:absolute;top:32px;right:12px;box-shadow:0 0 25px #FF9800;animation:sunGlow2 1.2s infinite alternate;z-index:1}
+@keyframes sunGlow2{from{transform:scale(1)}to{transform:scale(1.15)}}
+.bird{position:absolute;font-size:16px;animation:birdFly 7s linear infinite;z-index:1}
+.bird1{top:40px;animation-delay:0s}.bird2{top:52px;animation-delay:2s;font-size:12px}
+@keyframes birdFly{from{left:-20px}to{left:110%}}
+.bike{position:absolute;bottom:28px;font-size:26px;animation:bikeGo 5s linear infinite;z-index:1;opacity:0.8}
+@keyframes bikeGo{0%{left:-40px;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:110%;opacity:0}}
+.flag-pole{position:absolute;top:32px;left:12px;width:3px;height:58px;background:#333}
+.flag-cloth{position:absolute;top:32px;left:15px;font-size:24px;animation:flagW 0.6s infinite alternate}
+@keyframes flagW{from{transform:rotate(-6deg) scale(1)}to{transform:rotate(6deg) scale(1.08)}}
+.road2{position:relative;height:115px;margin-top:68px;background:linear-gradient(#666,#444);border-top:4px solid #fff;border-bottom:6px solid #1b5e20;overflow:hidden}
+.road-line{position:absolute;top:50%;left:0;width:200%;height:4px;background:repeating-linear-gradient(90deg,#fff 0 20px,transparent 20px 40px);animation:roadMove 0.8s linear infinite}
+@keyframes roadMove{to{transform:translateX(-40px)}}
+.ansar-man{position:absolute;bottom:8px;left:-80px;font-size:58px;z-index:5;animation:walkUltra 3.2s ease-out forwards, bob 0.4s 0s 8 alternate}
+@keyframes walkUltra{to{left:135px}}
+@keyframes bob{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-4px) rotate(2deg)}}
+.shadow-man{position:absolute;bottom:2px;left:140px;width:55px;height:10px;background:rgba(0,0,0,0.35);border-radius:50%;opacity:0;animation:shadowIn 0.5s 3.2s forwards}
+@keyframes shadowIn{to{opacity:1}}
+.bag2{position:absolute;bottom:8px;left:195px;font-size:28px;opacity:0;animation:bagDrop2 0.6s 3.2s forwards;z-index:4}
+@keyframes bagDrop2{from{opacity:0;transform:translateY(-60px) rotate(-30deg)}to{opacity:1;transform:translateY(0)}}
+.stick{position:absolute;bottom:8px;left:190px;font-size:28px;opacity:0;animation:bagDrop2 0.6s 3.5s forwards;z-index:4}
+.speech{position:absolute;top:32px;left:50%;transform:translateX(-50%);background:white;border:2px solid #1b5e20;padding:7px 10px;border-radius:12px;font-size:13px;font-weight:bold;color:#1b5e20;opacity:0;white-space:nowrap;animation:speechIn 0.8s 3.8s forwards;z-index:10;box-shadow:0 3px 10px rgba(0,0,0,0.25)}
+@keyframes speechIn{from{opacity:0;transform:translateX(-50%) scale(0.5)}to{opacity:1;transform:translateX(-50%) scale(1)}}
+.login-ultra{opacity:0;transform:translateY(30px) rotateX(20deg);animation:gateOpen 0.9s 4.5s forwards;transform-origin:top}
+@keyframes gateOpen{to{opacity:1;transform:translateY(0) rotateX(0)}}
 </style>
 </head>
 <body>
 
-<!-- ===== INTRO PAGE - 4 SEC ===== -->
 <div id="splash">
-  <div>
-  <img src="https://i.ibb.co.com/7JH9TqXx/Images.png" class="photo-box">
-  <img src="https://i.ibb.co.com/3mpn7P3z/Whats-App-Image-2026-11-22-at-12-54-34-PM.jpg" class="photo-box">
-  <img src="https://i.ibb.co.com/bM8rFmSM/Whats-App-Image-2026-11-18-at-11-52-38-PM.jpg" class="photo-box">
-  </div>
+  <div><img src="https://i.ibb.co.com/7JH9TqXx/Images.png" class="photo-box"><img src="https://i.ibb.co.com/3mpn7P3z/Whats-App-Image-2026-11-22-at-12-54-34-PM.jpg" class="photo-box"><img src="https://i.ibb.co.com/bM8rFmSM/Whats-App-Image-2026-11-18-at-11-52-38-PM.jpg" class="photo-box"></div>
   <div class="splash-top">শান্তি শৃঙ্খলা উন্নয়ন<br>নিরাপত্তা সর্বত্র আমরা</div>
   <div class="splash-club">আনসার ও ভিডিপি ক্লাব<br>পল্টন-ঢাকা</div>
-  <div class="splash-name">
-    <b>মোঃ রুহুল আমিন</b><br>
-    <span>পদবীঃ ওয়ার্ড দলনেতা<br>মোবাইলঃ 01951-480434</span>
-  </div>
-  <div class="splash-msg">
-  দেশের শান্তি আর মানুষের নিরাপত্তার জন্য আমরা সবসময় প্রস্তুত। দিন হোক বা রাত, ডিউটি হোক বা বিপদ — আনসার ও ভিডিপি সদস্যরা নিজের এলাকাকে নিরাপদ রাখতে নীরবে কাজ করে যায়। এটাই আমাদের গর্ব, এটাই আমাদের প্রতিজ্ঞা।
-  </div>
+  <div class="splash-name"><b>মোঃ রুহুল আমিন</b><br><span>পদবীঃ ওয়ার্ড দলনেতা<br>মোবাইলঃ 01951-480434</span></div>
+  <div class="splash-msg">দেশের শান্তি আর মানুষের নিরাপত্তার জন্য আমরা সবসময় প্রস্তুত। দিন হোক বা রাত, ডিউটি হোক বা বিপদ — আনসার ও ভিডিপি সদস্যরা নিজের এলাকাকে নিরাপদ রাখতে নীরবে কাজ করে যায়। এটাই আমাদের গর্ব, এটাই আমাদের প্রতিজ্ঞা।</div>
   <p style="font-size:12px;color:#888;margin-top:18px">লোড হচ্ছে... দয়া করে অপেক্ষা করুন</p>
 </div>
 
-<!-- ===== MAIN LOGIN ===== -->
 <div id="main">
-<div class="menubar">
-<a href="index.html">🏠 হোম</a>
-<a href="home.html">📋 ডিউটি</a>
-<a href="home.html">📢 নোটিশ</a>
-<a href="home.html">👥 সদস্য</a>
-<a href="tel:01951480434">📞 যোগাযোগ</a>
-</div>
-
+<div class="menubar"><a href="index.html">🏠 হোম</a><a href="home.html">📋 ডিউটি</a><a href="home.html">📢 নোটিশ</a><a href="home.html">👥 সদস্য</a><a href="tel:01951480434">📞 যোগাযোগ</a></div>
 <div style="padding:20px">
 <p>শান্তি শৃঙ্খলা উন্নয়ন নিরাপত্তা সর্বত্র আমরা</p>
 <h1>আনসার ও ভিডিপি ক্লাব পল্টন-ঢাকা</h1>
 <b>মোঃ রুহুল আমিন</b><br>পদবীঃ ওয়ার্ড দলনেতা<br>মোবাইলঃ 01951-480434<br><br>
 
-<!-- ===== UNIQUE ANIMATION START ===== -->
-<div class="sky-box">
-  <div class="sun"></div>
-  <div class="cloud cloud1"></div>
-  <div class="cloud cloud2"></div>
-  <div class="flag">🇧🇩</div>
-  <div class="salute-text">👮 আসসালামু আলাইকুম স্যার! ডিউটিতে হাজির</div>
-  <div class="road">
-    <div class="man">🚶‍♂️</div>
-    <div class="bag">💼</div>
+<div class="ultra-box">
+  <div class="top-bar">⭐ পল্টন ক্লাব • ডিউটি রেডি • বাংলাদেশ ⭐</div>
+  <div class="sun2"></div>
+  <div class="bird bird1">🕊️</div>
+  <div class="bird bird2">🕊️</div>
+  <div class="flag-pole"></div>
+  <div class="flag-cloth">🇧🇩</div>
+  <div class="speech">👮 পল্টন ক্লাব - ডিউটি রেডি স্যার!</div>
+  <div class="road2">
+    <div class="road-line"></div>
+    <div class="bike">🏍️</div>
+    <div class="ansar-man">👮‍♂️</div>
+    <div class="shadow-man"></div>
+    <div class="bag2">💼</div>
+    <div class="stick">🦯</div>
   </div>
 </div>
-<!-- ===== UNIQUE ANIMATION END ===== -->
 
-<div class="box login-anim" id="loginBox"><h3>সদস্য লগইন</h3>
+<div class="box login-ultra" id="loginBox"><h3>সদস্য লগইন</h3>
 <input id="uid" placeholder="ইউজার আইডি"><br>
 <input id="pass" type="password" placeholder="পাসওয়ার্ড"><br>
 <button onclick="login()">লগইন</button><p id="msg" style="color:red"></p></div>
@@ -101,9 +92,7 @@ button{width:95%;padding:12px;background:#2e7d32;color:white;border:none;border-
 <div id="welcome-box" style="display:none;background:white;padding:20px;border-radius:15px;max-width:350px;margin:auto;">
 <h3>আসসালামু আলাইকুম!</h3>
 <p>ধন্যবাদ, আপনার অ্যাকাউন্টে সফলভাবে লগইন হয়েছে।</p>
-<p>আনসার ভিডিপি ক্লাব, পল্টন-এ আপনাকে স্বাগতম।<br>
-আপনার ডিউটি এবং সকল আপডেট এখান থেকেই দেখতে পারবেন।</p>
-<hr>
+<p>আনসার ভিডিপি ক্লাব, পল্টন-এ আপনাকে স্বাগতম।<br>আপনার ডিউটি এবং সকল আপডেট এখান থেকেই দেখতে পারবেন।</p><hr>
 <p style="color:#2e7d32;font-weight:bold;">অপেক্ষা করুন, আপনাকে হোম পেজে নিয়ে যাওয়া হচ্ছে...</p>
 <p style="font-size:28px;font-weight:bold;color:#1b5e20;" id="countdown">৫</p>
 <p style="color:#666;font-size:14px;">৫ সেকেন্ডের মধ্যে হোম পেজে চলে যাবেন</p>
@@ -112,89 +101,18 @@ button{width:95%;padding:12px;background:#2e7d32;color:white;border:none;border-
 </div>
 
 <script>
-setTimeout(function(){
-  document.getElementById('splash').style.display="none";
-  document.getElementById('main').style.display="block";
-}, 4000);
-
+setTimeout(function(){document.getElementById('splash').style.display="none";document.getElementById('main').style.display="block";},4000);
 function login(){
 let u=document.getElementById('uid').value.trim();
 let p=document.getElementById('pass').value.trim();
-let users = {
-  "admin": "Paltan@2018",
-  "SAIMUN ISLAM": "46620",
-  "NATASHA AKTER": "46626",
-  "SAKIBUL ISLAM ROHAN": "85971",
-  "SHAFWAN": "79161",
-  "ABDULLAH NOMAN": "32517",
-  "SAMIR": "71113",
-  "NUR NOBI": "46604",
-  "OPU RAYHAN": "71121",
-  "SAKIBUL ISLAM KHAN": "11289",
-  "FAHAD HOSSAIN": "73641",
-  "AMIR HAMZA": "85969",
-  "YASMIN AKTER": "36576",
-  "SADIYA AKTER": "123",
-  "SWAPNA AKTER": "46841",
-  "SHANTAMONI": "123",
-  "SUME AKTER": "18249",
-  "KAKOLI AKTER": "46693",
-  "member20": "",
-  "member21": "",
-  "member22": "",
-  "member23": "",
-  "member24": "",
-  "member25": "",
-  "member26": "",
-  "member27": "",
-  "member28": "",
-  "member29": "",
-  "member30": "",
-  "member31": "",
-  "member32": "",
-  "member33": "",
-  "member34": "",
-  "member35": "",
-  "member36": "",
-  "member37": "",
-  "member38": "",
-  "member39": "",
-  "member40": "",
-  "member41": "",
-  "member42": "",
-  "member43": "",
-  "member44": "",
-  "member45": "",
-  "member46": "",
-  "member47": "",
-  "member48": "",
-  "member49": "",
-  "member50": "",
-  "member51": "",
-  "member52": "",
-  "member53": "",
-  "member54": "",
-  "member55": "",
-  "member56": "",
-  "member57": "",
-  "member58": "",
-  "member59": "",
-  "member60": "",
-};
+let users={"admin":"Paltan@2018","SAIMUN ISLAM":"46620","NATASHA AKTER":"46626","SAKIBUL ISLAM ROHAN":"85971","SHAFWAN":"79161","ABDULLAH NOMAN":"32517","SAMIR":"71113","NUR NOBI":"46604","OPU RAYHAN":"71121","SAKIBUL ISLAM KHAN":"11289","FAHAD HOSSAIN":"73641","AMIR HAMZA":"85969","YASMIN AKTER":"36576","SADIYA AKTER":"123","SWAPNA AKTER":"46841","SHANTAMONI":"123","SUME AKTER":"18249","KAKOLI AKTER":"46693","member20":"","member21":"","member22":"","member23":"","member24":"","member25":"","member26":"","member27":"","member28":"","member29":"","member30":"","member31":"","member32":"","member33":"","member34":"","member35":"","member36":"","member37":"","member38":"","member39":"","member40":"","member41":"","member42":"","member43":"","member44":"","member45":"","member46":"","member47":"","member48":"","member49":"","member50":"","member51":"","member52":"","member53":"","member54":"","member55":"","member56":"","member57":"","member58":"","member59":"","member60":""};
 if(u in users && users[u]==p){
   document.getElementById('loginBox').style.display="none";
-  document.querySelector('.sky-box').style.display="none";
+  document.querySelector('.ultra-box').style.display="none";
   document.getElementById('welcome-box').style.display="block";
-  let sec = 5;
-  document.getElementById('countdown').innerText = "৫";
-  let banglaNum = ["০","১","২","৩","৪","৫"];
-  let timer = setInterval(function(){
-    sec--;
-    if(sec >= 0){ document.getElementById('countdown').innerText = banglaNum[sec]; }
-    if(sec <= 0){ clearInterval(timer); window.location.href="home.html"; }
-  }, 1000);
-}
-else{ document.getElementById('msg').innerText="ভুল আইডি বা পাসওয়ার্ড!"; }
+  let sec=5;document.getElementById('countdown').innerText="৫";let bn=["০","১","২","৩","৪","৫"];
+  let t=setInterval(function(){sec--;if(sec>=0){document.getElementById('countdown').innerText=bn[sec];}if(sec<=0){clearInterval(t);window.location.href="home.html";}},1000);
+}else{document.getElementById('msg').innerText="ভুল আইডি বা পাসওয়ার্ড!";}
 }
 </script>
 </body>
